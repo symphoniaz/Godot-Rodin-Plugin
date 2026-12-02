@@ -130,4 +130,3 @@ func save_gltf() -> PackedByteArray:
 	gltf_document_save.write_to_filesystem(gltf_state_save, path)
 	printerr("临时导出: ", path)
 	return FileAccess.get_file_as_bytes(path)
-
